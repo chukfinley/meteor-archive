@@ -4,6 +4,7 @@
 
 | Date | Filename | Version | MD5 Hash |
 |------|----------|---------|----------|
+| 2026-12-02 20:19 | [meteor-client-26.3-46.jar](meteor-client/meteor-client-26.3-46.jar) |  | `21c704d80aa7bf10d0b1a4449b99a9dd` |
 | 2026-12-01 14:33 | [meteor-client-26.3-44.jar](meteor-client/meteor-client-26.3-44.jar) |  | `7c9d9c910174a7b66f29f9c1fd4a49de` |
 | 2026-11-30 06:29 | [meteor-client-26.3-42.jar](meteor-client/meteor-client-26.3-42.jar) |  | `b29a7f550312ccbeb6bd8fdc8dfb4e33` |
 | 2026-11-28 06:31 | [meteor-client-26.3-36.jar](meteor-client/meteor-client-26.3-36.jar) |  | `db96c97ad90de5354ec3ee65872a3265` |
